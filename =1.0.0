@@ -1,0 +1,14 @@
+Collecting moviepy
+  Using cached moviepy-2.1.1-py3-none-any.whl.metadata (6.9 kB)
+Requirement already satisfied: decorator<6.0,>=4.0.2 in ./venv_py-gpt/lib/python3.10/site-packages (from moviepy) (5.1.1)
+Requirement already satisfied: imageio<3.0,>=2.5 in ./venv_py-gpt/lib/python3.10/site-packages (from moviepy) (2.36.1)
+Requirement already satisfied: imageio_ffmpeg>=0.2.0 in ./venv_py-gpt/lib/python3.10/site-packages (from moviepy) (0.5.1)
+Requirement already satisfied: numpy>=1.25.0 in ./venv_py-gpt/lib/python3.10/site-packages (from moviepy) (1.26.4)
+Requirement already satisfied: proglog<=1.0.0 in ./venv_py-gpt/lib/python3.10/site-packages (from moviepy) (0.1.10)
+Requirement already satisfied: python-dotenv>=0.10 in ./venv_py-gpt/lib/python3.10/site-packages (from moviepy) (1.0.1)
+Requirement already satisfied: pillow<11.0,>=9.2.0 in ./venv_py-gpt/lib/python3.10/site-packages (from moviepy) (10.4.0)
+Requirement already satisfied: setuptools in ./venv_py-gpt/lib/python3.10/site-packages (from imageio_ffmpeg>=0.2.0->moviepy) (75.3.0)
+Requirement already satisfied: tqdm in ./venv_py-gpt/lib/python3.10/site-packages (from proglog<=1.0.0->moviepy) (4.66.6)
+Using cached moviepy-2.1.1-py3-none-any.whl (123 kB)
+Installing collected packages: moviepy
+Successfully installed moviepy-2.1.1
